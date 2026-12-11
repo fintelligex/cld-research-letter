@@ -1,4 +1,4 @@
-# The Curse of Low Dimensionality: fooled by data and blind to complexity?
+# The Curse of Low Dimensionality: fooled by data and blind to complexity.
 
 Code and derived tables for the Research Letter by Cris Doloc, PhD (FintelligeX), submitted to *Quantitative Finance*.
 
@@ -22,4 +22,4 @@ Python 3 with the packages in `requirements.txt`.
 
 ## Citation
 
-Doloc, C. (2026). The Curse of Low Dimensionality: fooled by data and blind to complexity?. *Quantitative Finance*. DOI to be added on acceptance. Code archive DOI: to be added.
+Doloc, C. (2026). The Curse of Low Dimensionality: fooled by data and blind to complexity. *Quantitative Finance*. DOI to be added on acceptance. Code archive DOI: to be added.
